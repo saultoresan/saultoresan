@@ -1,6 +1,6 @@
 <a href="https://playvis.com"><img src="assets/banner.webp" width="100%" alt="Saul Toresan. Applied AI: voice AI, real-time 3D, agents. Film and media: visualization on Jurassic World, Fast &amp; Furious, Spider-Man. Behind the name, a fight on top of a moving train, made in Playvis."></a>
 
-I've spent ten years in film previs, working out shots with directors on films like Jurassic World, Spider-Man, Fast & Furious and Aquaman before anyone spends the big money. Now I also build software, mostly voice AI and real-time 3D, from my studio [Deepvis](https://deepvis.co) in London.
+I've spent more than ten years in film previs, working out shots with directors on films like Jurassic World, Spider-Man, Fast & Furious and Aquaman before anyone spends the big money. Now I also build software, mostly voice AI and real-time 3D, from my studio [Deepvis](https://deepvis.co) in London.
 
 [LinkedIn](https://www.linkedin.com/in/saultoresan) · [IMDb](https://www.imdb.com/name/nm9113286/) · [X](https://x.com/saultoresan)
 
